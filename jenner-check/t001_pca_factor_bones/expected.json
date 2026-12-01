@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-01T10:13:28.018539Z",
+  "_captured_run_id": "r_01c5229dcddb442e873aa1683c52bf4d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Prin1: Eigenvalue=4.477993  Proportion=0.7463  Cumulative=0.7463",
+    "Prin2: Eigenvalue=0.749924  Proportion=0.1250  Cumulative=0.8713",
+    "NOTE: PROC PLOT produced 1 plot(s) from 25 observations.",
+    "NOTE: Number of Observations: 25"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

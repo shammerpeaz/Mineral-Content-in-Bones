@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pca_factor_bones",
+  "source_file": "PCA and FA in SAS.sas",
+  "source_blob_sha": "05abcce7a70af17fec58ab2ce09053a32b25cfb7",
+  "source_commit": "be69285c309da2344162239098faac8437e89393",
+  "notes": "PCA and factor analysis of bone mineral content; the proc import of Table1_8.csv is replaced by an inline data step holding the same 25 rows, analysis steps unchanged."
+}

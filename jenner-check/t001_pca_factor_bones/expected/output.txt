@@ -1,0 +1,290 @@
+                                                   The Jenner System               10:13 Tuesday, December 1, 2026     1
+
+                                                   The CORR Procedure
+
+                             6  Variables:  x1       x2       x3       x4       x5       x6
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     x1              25     0.84380     0.11402    21.09500     0.49300     1.10300
+                     x2              25     0.81832     0.10685    20.45800     0.53200     1.05200
+                     x3              25     1.79268     0.28347    44.81700     1.03700     2.33400
+                     x4              25     1.73484     0.26360    43.37100     1.26800     2.23800
+                     x5              25     0.70440     0.10756    17.61000     0.53300     0.87300
+                     x6              25     0.69384     0.10295    17.34600     0.48200     0.87200
+
+
+                                        Pearson Correlation Coefficients, N = 25
+                                              Prob > |r| under H0: Rho=0
+
+                               x1            x2            x3            x4            x5            x6
+
+                 x1       1.00000       0.85181       0.69146       0.66826       0.74369       0.67789
+                                         <.0001        0.0001        0.0003        <.0001        0.0002
+
+                 x2       0.85181       1.00000       0.61192       0.74909       0.74218       0.80980
+                           <.0001                      0.0012        <.0001        <.0001        <.0001
+
+                 x3       0.69146       0.61192       1.00000       0.89365       0.55222       0.44020
+                           0.0001        0.0012                      <.0001        0.0042        0.0277
+
+                 x4       0.66826       0.74909       0.89365       1.00000       0.62555       0.61882
+                           0.0003        <.0001        <.0001                      0.0008        0.0010
+
+                 x5       0.74369       0.74218       0.55222       0.62555       1.00000       0.72889
+                           <.0001        <.0001        0.0042        0.0008                      <.0001
+
+                 x6       0.67789       0.80980       0.44020       0.61882       0.72889       1.00000
+                           0.0002        <.0001        0.0277        0.0010        <.0001
+                                                   The Jenner System               10:13 Tuesday, December 1, 2026     2
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations        25
+                                                 Variables            6
+
+                                                   Simple Statistics                                   
+
+                                    x1           x2           x3           x4           x5           x6
+
+                 Mean      0.843800000  0.818320000  1.792680000  1.734840000  0.704400000  0.693840000
+                 StD       0.114024486  0.106854543  0.283473503  0.263599077  0.107556574  0.102952125
+
+                                                   Correlation Matrix                         
+
+                                          x1        x2        x3        x4        x5        x6
+
+                          x1          1.0000    0.8518    0.6915    0.6683    0.7437    0.6779
+                          x2          0.8518    1.0000    0.6119    0.7491    0.7422    0.8098
+                          x3          0.6915    0.6119    1.0000    0.8936    0.5522    0.4402
+                          x4          0.6683    0.7491    0.8936    1.0000    0.6256    0.6188
+                          x5          0.7437    0.7422    0.5522    0.6256    1.0000    0.7289
+                          x6          0.6779    0.8098    0.4402    0.6188    0.7289    1.0000
+
+                                     Eigenvalues of the Correlation Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  4.47799320  3.72806930      0.7463      0.7463
+                                   2  0.74992391  0.42862149      0.1250      0.8713
+                                   3  0.32130242  0.03874145      0.0536      0.9249
+                                   4  0.28256097  0.15474434      0.0471      0.9720
+                                   5  0.12781663  0.08741376      0.0213      0.9933
+                                   6  0.04040287                  0.0067      1.0000
+
+                                                      Eigenvectors                            
+
+                                       Prin1     Prin2     Prin3     Prin4     Prin5     Prin6
+
+                          x1        0.423996  -.077124  -.586258  -.465829  0.312327  -.395014
+                          x2        0.436494  -.208812  0.077612  -.436572  -.635783  0.406242
+                          x3        0.380661  0.654564  -.065426  0.078843  0.336072  0.550638
+                          x4        0.414771  0.444494  0.400305  0.124510  -.287552  -.609884
+                          x5        0.400624  -.303631  -.383324  0.755377  -.169260  0.033583
+                          x6        0.390209  -.481901  0.582080  0.009720  0.523405  0.051418
+                                                   The Jenner System               10:13 Tuesday, December 1, 2026     3
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations        25
+                                                 Variables            6
+
+                                                   Simple Statistics                                   
+
+                                    x1           x2           x3           x4           x5           x6
+
+                 Mean      0.843800000  0.818320000  1.792680000  1.734840000  0.704400000  0.693840000
+                 StD       0.114024486  0.106854543  0.283473503  0.263599077  0.107556574  0.102952125
+
+                                                   Correlation Matrix                         
+
+                                          x1        x2        x3        x4        x5        x6
+
+                          x1          1.0000    0.8518    0.6915    0.6683    0.7437    0.6779
+                          x2          0.8518    1.0000    0.6119    0.7491    0.7422    0.8098
+                          x3          0.6915    0.6119    1.0000    0.8936    0.5522    0.4402
+                          x4          0.6683    0.7491    0.8936    1.0000    0.6256    0.6188
+                          x5          0.7437    0.7422    0.5522    0.6256    1.0000    0.7289
+                          x6          0.6779    0.8098    0.4402    0.6188    0.7289    1.0000
+
+                                     Eigenvalues of the Correlation Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  4.47799320  3.72806930      0.7463      0.7463
+                                   2  0.74992391                  0.1250      0.8713
+
+                                                      Eigenvectors        
+
+                                                           Prin1     Prin2
+
+                                              x1        0.423996  -.077124
+                                              x2        0.436494  -.208812
+                                              x3        0.380661  0.654564
+                                              x4        0.414771  0.444494
+                                              x5        0.400624  -.303631
+                                              x6        0.390209  -.481901
+                                                   The Jenner System               10:13 Tuesday, December 1, 2026     4
+
+       Plot of Prin2*Prin1.  Legend: A = 1 obs, B = 2 obs, etc.        
+
+ 3 +                                                                   
+   |                                                                   
+   |                                                                   
+   |                                                                   
+ 2 +                               A                                   
+   |                                              A                    
+   |                                                                   
+   |           A             A                                         
+ 1 +                                            A                      
+   |                                                                   
+   |                           A   A                                   
+   |                               A A                                 
+ 0 +                                  A    A    A A                    
+   |                      A      B                            A        
+   |                          A                                        
+   |                      A A                                          
+-1 +       A                                AA     A                   
+   |                                      A                            
+   |                                                                   
+   |                                                                   
+-2 +                                                                   
+   ++----------+----------+----------+----------+----------+----------+
+    -6         -4         -2          0          2          4          6
+                                    Prin1
+
+
+                                                   The Jenner System               10:13 Tuesday, December 1, 2026     5
+
+
+                                                  The FACTOR Procedure
+
+                                      Initial Factor Method: Principal Components
+
+                                  1 factor will be retained by the MINEIGEN criterion.
+
+                     Eigenvalues of the Correlation Matrix: Total = 6.00000000 Average = 1.00000000
+                                         Eigenvalue   Difference   Proportion   Cumulative
+                              Factor 1       4.4780       3.7281       0.7463       0.7463
+                              Factor 2       0.7499       0.4286       0.1250       0.8713
+                              Factor 3       0.3213       0.0387       0.0536       0.9249
+                              Factor 4       0.2826       0.1547       0.0471       0.9720
+                              Factor 5       0.1278       0.0874       0.0213       0.9933
+                              Factor 6       0.0404                    0.0067       1.0000
+
+                                               Scree Plot of Eigenvalues
+
+                         Eigenvalue
+                             4.48 +*
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +            *
+                                  +
+                                  +                        *          *           *
+                             0.00 +                                                           *
+                                  +------------------------------------------------------------
+                                   1.00                                                    6.00
+                                   Number
+
+                                                     Factor Pattern
+                                                                Factor1
+                                                x1              0.89723
+                                                x2              0.92368
+                                                x3              0.80553
+                                                x4              0.87771
+                                                x5              0.84777
+                                                x6              0.82573
+
+                                           Variance Explained by Each Factor
+                                                         Factor1
+                                                       4.4779932
+
+                                     Final Communality Estimates: Total = 4.477993
+                                                x1               0.8050
+                                                x2               0.8532
+                                                x3               0.6489
+                                                x4               0.7704
+                                                x5               0.7187
+                                                x6               0.6818
+                                                   The Jenner System               10:13 Tuesday, December 1, 2026     6
+
+
+                                                  The FACTOR Procedure
+
+                                      Initial Factor Method: Principal Components
+
+                                  2 factors will be retained by the NFACTOR criterion.
+
+                     Eigenvalues of the Correlation Matrix: Total = 6.00000000 Average = 1.00000000
+                                         Eigenvalue   Difference   Proportion   Cumulative
+                              Factor 1       4.4780       3.7281       0.7463       0.7463
+                              Factor 2       0.7499       0.4286       0.1250       0.8713
+                              Factor 3       0.3213       0.0387       0.0536       0.9249
+                              Factor 4       0.2826       0.1547       0.0471       0.9720
+                              Factor 5       0.1278       0.0874       0.0213       0.9933
+                              Factor 6       0.0404                    0.0067       1.0000
+
+                                                     Factor Pattern
+                                                           Factor1    Factor2
+                                           x1              0.89723   -0.06679
+                                           x2              0.92368   -0.18083
+                                           x3              0.80553    0.56684
+                                           x4              0.87771    0.38492
+                                           x5              0.84777   -0.26294
+                                           x6              0.82573   -0.41732
+
+                                           Variance Explained by Each Factor
+                                                    Factor1    Factor2
+                                                  4.4779932  0.7499239
+
+                                     Final Communality Estimates: Total = 5.227917
+                                                x1               0.8095
+                                                x2               0.8859
+                                                x3               0.9702
+                                                x4               0.9185
+                                                x5               0.7879
+                                                x6               0.8560
+
+                                                Rotation Method: Varimax
+
+                                            Orthogonal Transformation Matrix
+                                                                 1          2
+                                           1               0.77257    0.63493
+                                           2              -0.63493    0.77257
+
+                                                 Rotated Factor Pattern
+                                                           Factor1    Factor2
+                                           x1              0.73558    0.51808
+                                           x2              0.82842    0.44677
+                                           x3              0.26242    0.94938
+                                           x4              0.43369    0.85466
+                                           x5              0.82191    0.33514
+                                           x6              0.90290    0.20188
+
+                                           Variance Explained by Each Factor
+                                                    Factor1    Factor2
+                                                  2.9750630  2.2528541
+
+                                     Final Communality Estimates: Total = 5.227917
+                                                x1               0.8095
+                                                x2               0.8859
+                                                x3               0.9702
+                                                x4               0.9185
+                                                x5               0.7879
+                                                x6               0.8560

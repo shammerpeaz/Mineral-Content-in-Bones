@@ -1,0 +1,115 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          * Principal Component Analysis and Factor Analysis in SAS;
+5
+6          /* data read inline from Table1_8.csv in place of proc import */
+7          data work.data;
+8          input subject x1 x2 x3 x4 x5 x6;
+9          datalines;
+35         ;
+36         run;
+NOTE: DATA WORK.DATA
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: The data set WORK.DATA has 25 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+37
+38         %let varlist = x1 x2 x3 x4 x5 x6;
+39
+40         proc corr data=data;
+41         var &varlist;
+42         run;
+NOTE: PROC CORR data=WORK.DATA
+
+43
+44         * Principal component analysis (PCA);
+45         proc princomp data=data;
+46         var &varlist;
+47         run;
+NOTE: PROC PRINCOMP data=WORK.DATA
+
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=4.477993  Proportion=0.7463  Cumulative=0.7463
+NOTE:   Prin2: Eigenvalue=0.749924  Proportion=0.1250  Cumulative=0.8713
+NOTE:   Prin3: Eigenvalue=0.321302  Proportion=0.0536  Cumulative=0.9249
+NOTE:   Prin4: Eigenvalue=0.282561  Proportion=0.0471  Cumulative=0.9720
+NOTE:   Prin5: Eigenvalue=0.127817  Proportion=0.0213  Cumulative=0.9933
+NOTE:   Prin6: Eigenvalue=0.040403  Proportion=0.0067  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6
+NOTE:   x1              0.423996   -0.077124   -0.586258   -0.465829    0.312327   -0.395014
+NOTE:   x2              0.436494   -0.208812    0.077612   -0.436572   -0.635783    0.406242
+NOTE:   x3              0.380661    0.654564   -0.065426    0.078843    0.336072    0.550638
+NOTE:   x4              0.414771    0.444494    0.400305    0.124510   -0.287552   -0.609884
+NOTE:   x5              0.400624   -0.303631   -0.383324    0.755377   -0.169260    0.033583
+NOTE:   x6              0.390209   -0.481901    0.582080    0.009720    0.523405    0.051418
+NOTE: Number of Observations: 25
+NOTE: Analysis based on Correlation Matrix
+NOTE: ODS plot written: ./ods_output/princomp_scree.svg
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+48
+49         * PCA with 2 components;
+50         proc princomp data=data
+51         n=2
+52         out=data;
+53         var &varlist;
+54         run;
+NOTE: PROC PRINCOMP data=WORK.DATA
+
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=4.477993  Proportion=0.7463  Cumulative=0.7463
+NOTE:   Prin2: Eigenvalue=0.749924  Proportion=0.1250  Cumulative=0.8713
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2
+NOTE:   x1              0.423996   -0.077124
+NOTE:   x2              0.436494   -0.208812
+NOTE:   x3              0.380661    0.654564
+NOTE:   x4              0.414771    0.444494
+NOTE:   x5              0.400624   -0.303631
+NOTE:   x6              0.390209   -0.481901
+NOTE: Number of Observations: 25
+NOTE: Analysis based on Correlation Matrix
+NOTE: The data set WORK.DATA has 25 observations and 9 variables.
+NOTE: ODS plot written: ./ods_output/princomp_scree.svg
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+55
+56         * Plotting principal components;
+57         proc plot data=data;
+58         plot prin2*prin1;
+59         run;
+60
+61         * Factor analysis;
+62         proc factor data=data
+NOTE: PROC PLOT data=WORK.DATA
+
+NOTE: PROC PLOT produced 1 plot(s) from 25 observations.
+63         method=principal
+64         priors=one
+65         rotate=none
+66         scree;
+67         var &varlist;
+68         run;
+NOTE: PROC FACTOR data=WORK.DATA
+
+NOTE: PROC FACTOR completed.
+69
+70         * Factor analysis retaining 2 factors, with varimax rotation;
+71         proc factor data=data
+72         method=principal
+73         priors=one
+74         nfactors=2
+75         rotate=varimax;
+76         var &varlist;
+77         run;
+NOTE: PROC FACTOR data=WORK.DATA
+
+NOTE: PROC FACTOR completed.
+78
+79
